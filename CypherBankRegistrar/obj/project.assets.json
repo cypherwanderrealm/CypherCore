@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\xXx\\CypherBankRegistrar\\CypherBankRegistrar\\CypherBankRegistrar.csproj",
+      "projectUniqueName": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\CypherBankRegistrar.csproj",
       "projectName": "CypherBankRegistrar",
-      "projectPath": "D:\\xXx\\CypherBankRegistrar\\CypherBankRegistrar\\CypherBankRegistrar.csproj",
+      "projectPath": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\CypherBankRegistrar.csproj",
       "packagesPath": "C:\\Users\\banda\\.nuget\\packages\\",
-      "outputPath": "D:\\xXx\\CypherBankRegistrar\\CypherBankRegistrar\\obj\\",
+      "outputPath": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
