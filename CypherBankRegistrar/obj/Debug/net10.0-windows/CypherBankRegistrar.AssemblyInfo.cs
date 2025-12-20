@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CypherBankRegistrar")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cc3a3e1efe8d3ee268870474c2b99812f945b6e4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+397a5430ccac4c19a2582e64f32ff3ea5ed4fed2")]
 [assembly: System.Reflection.AssemblyProductAttribute("CypherBankRegistrar")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CypherBankRegistrar")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

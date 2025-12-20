@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\frmaddaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|solutionrelative:cypherbankregistrar\\frmaddaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|solutionrelative:cypherbankregistrar\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\uicontrolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|solutionrelative:cypherbankregistrar\\uicontrolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\frmaddaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|solutionrelative:cypherbankregistrar\\frmaddaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\frmaddaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|solutionrelative:cypherbankregistrar\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\uicontrolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|solutionrelative:cypherbankregistrar\\uicontrolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F0E3D278-F8F2-2022-0182-8E6552AB3E2F}|CypherBankRegistrar\\CypherBankRegistrar.csproj|d:\\github\\cyphercore\\cypherbankregistrar\\cypherbankregistrar\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,11 +34,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "frmRegistrar.cs [Design]",
               "DocumentMoniker": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\frmRegistrar.cs",
               "RelativeDocumentMoniker": "CypherBankRegistrar\\frmRegistrar.cs",
@@ -50,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "frmAddAccount.cs [Design]",
               "DocumentMoniker": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\frmAddAccount.cs",
               "RelativeDocumentMoniker": "CypherBankRegistrar\\frmAddAccount.cs",
@@ -62,7 +62,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "frmAddAccount.cs",
               "DocumentMoniker": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\frmAddAccount.cs",
               "RelativeDocumentMoniker": "CypherBankRegistrar\\frmAddAccount.cs",
@@ -75,7 +75,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "frmRegistrar.cs",
               "DocumentMoniker": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\frmRegistrar.cs",
               "RelativeDocumentMoniker": "CypherBankRegistrar\\frmRegistrar.cs",
@@ -88,13 +88,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "UIControlManager.cs",
               "DocumentMoniker": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\UIControlManager.cs",
               "RelativeDocumentMoniker": "CypherBankRegistrar\\UIControlManager.cs",
               "ToolTip": "D:\\GitHub\\cyphercore\\CypherBankRegistrar\\CypherBankRegistrar\\UIControlManager.cs",
               "RelativeToolTip": "CypherBankRegistrar\\UIControlManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK0AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-19T12:21:13.492Z",
               "EditorCaption": ""
